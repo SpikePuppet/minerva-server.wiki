@@ -1,0 +1,1 @@
+Tactics files are configuration files which outline how a device should be configured to fulfil what you need it to do. These are YAML files.
