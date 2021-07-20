@@ -1,3 +1,1 @@
-Welcome to the minerva-server wiki!
-
-this is a line to test out wikis since this Is my first time using it
+Welcome to the Minerva Server, part of the Minerva Configuration Service. This server manages hosting configuration files called Tactics, which outline how a device should be configured to work. See the section called Tactics for more.
